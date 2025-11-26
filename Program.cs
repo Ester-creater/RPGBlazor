@@ -6,10 +6,11 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddScoped(sp => new HttpClient
 {
-    BaseAddress = new Uri()
+    BaseAddress = new Uri("https://rpgapids20252.azurewebsites.net/") //colocar nossa API, linkada no azure
 });
 
 builder.Services.AddScoped<UsuarioService>();
+builder.Services.AddScoped<PersonagemService>();
 builder.Services.AddBlazoredLocalStorage();
 
 // Add services to the container.
